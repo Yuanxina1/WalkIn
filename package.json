@@ -1,0 +1,14 @@
+{
+  "name": "walkin-three",
+  "version": "0.2.0",
+  "license": "MIT",
+  "private": true,
+  "description": "First-person controls for an existing Three.js world. Bring your own scene, camera and renderer.",
+  "type": "module",
+  "exports": "./walkin.module.js",
+  "types": "./walkin.d.ts",
+  "files": ["walkin.js","walkin.module.js","walkin.d.ts","THIRD_PARTY.txt"],
+  "scripts": {"build":"node build.mjs","test":"node --test *.test.js"},
+  "peerDependencies":{"three":"^0.180.0"},
+  "devDependencies": {"three":"0.180.0","three-mesh-bvh":"0.9.2","esbuild":"0.25.12"}
+}

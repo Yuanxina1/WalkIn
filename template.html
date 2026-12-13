@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WalkIn · 回廊美术馆</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 system-ui,sans-serif;background:#a5d7ee;color:#19292d;overflow:hidden}canvas{display:block;width:100vw;height:100dvh;touch-action:none}header,footer{position:fixed;left:0;right:0;display:flex;align-items:center;padding:clamp(16px,3vw,34px);pointer-events:none}
+header{top:0;justify-content:space-between}footer{bottom:0;justify-content:center;flex-direction:column;gap:12px}
+b,span,button{padding:10px 17px;border-radius:28px;background:#fffdf6;box-shadow:0 3px 25px #0001}
+b{font:800 21px Arial;letter-spacing:-.7px}b small{font:600 13px system-ui;letter-spacing:0;border-left:1px solid #ccc;padding-left:13px;margin-left:12px}
+#status{background:#20353c;color:#fff;font-size:13px}#status:before{content:'';display:inline-block;width:8px;height:8px;background:#b1c2cf;border-radius:50%;margin-right:8px}#status.on:before{background:#8ff0a6}
+button{color:#152833;background:#ffdc5b;padding:15px 32px;pointer-events:auto;font:700 16px system-ui;border:none;cursor:pointer}button:hover{background:#ffe895}
+p{margin:0;text-align:center;padding:7px 15px;border-radius:16px;background:#142933db;color:white;font-size:13px}
+@media(max-width:500px){b small{display:none}header,footer{padding:17px}p{font-size:12px}}
+</style>
+<body>
+<canvas></canvas>
+<header><b>WalkIn<small>回廊美术馆</small></b><span id="status">原场景 · 俯瞰</span></header>
+<footer><p id="help">在同一个场景中，试试第一人称漫游</p><button id="toggle">进入漫游　→</button></footer>
+<script src="./walkin.js"></script>
+<script>/*HOST*/</script>
+</body></html>
